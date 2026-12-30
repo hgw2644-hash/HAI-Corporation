@@ -1,0 +1,57 @@
+HAI 2.0 PILOT 01 · 시험 기록
+
+PASS   Linux / CPython 3.12.16에서 Python unittest 26건. 개별 항목은 TEST_LOG.txt 참조.
+PASS   로컬 Chromium과 Playwright. 11개 메뉴, 정적 직원 29명, 프로젝트 접수, 요구와 계획 승인,
+       세 과제 기록, 모의 검증 증거 입력, 결과 승인, 전시장 등록 확인. 폭 390에서 메뉴별 가로 넘침 검사.
+       가상의 담당자와 테스트 데이터를 사용한 화면 흐름 시험입니다.
+PASS   node --check app.js. ZIP 무결성과 문서판 확장자 검사. MSI 추출 파일과 소스 비교.
+MOCK   CLI 위임 회신과 훅 입력은 합성 데이터입니다. 실제 사내 모델을 시험하지 않았습니다.
+NOT_RUN   Windows Installer 설치, 제거, 단축키, 한국어 계정, Tk GUI, Python 3.14,
+          사내 Nemotron 응답, Claude Code 권한과 hooks, 재부팅, ANSYS 및 사내망 제품 실행.
+          회사 메일의 첨부 허용 여부와 보안 서명도 별도 확인이 필요합니다.
+
+현장 합격 체크리스트
+[ ] 시험 데이터 폴더에서 doctor 출력의 Python과 CLI 경로가 실제 환경과 일치
+[ ] 기존 V1 및 사용자 편집 파일의 내용 보존. 충돌 없는 신규 계정에서 29개와 20개 등록 확인
+[ ] 새 세션에서 루미와 플랜의 ID 확인. 실제 도구 호출과 회신 증거 확인
+[ ] 계획 반려 후 구현 금지. 수정본 재승인 후 담당자 호출
+[ ] QA 실패 후 재작업, 제출 후 파일 변경 시 등록 차단
+[ ] 새 세션에서 이전 결정·다음 조치 확인. 기록 누락 시 누락 사실 보고
+[ ] 시작·종료 이벤트가 오지 않는 경우 수동 이력으로 진행하고 실시간 지원 표시 금지
+[ ] 10시와 17시 보고 중복 여부 확인. 별도 경로로 백업 복구 후 대기 모드 확인
+[ ] MSI를 사용하는 경우 설치 위치와 제거 후 DB 및 V1 보존 검증
+문제 보고 형식   환경 / 실행 명령 / 기대값 / 관찰값 / 오류 요약 / 개인·기밀정보 제거 여부
+test_backup (test_hai.Tests.test_backup) ... ok
+test_blocked (test_hai.Tests.test_blocked) ... ok
+test_brieftime (test_hai.Tests.test_brieftime) ... ok
+test_delegate (test_hai.Tests.test_delegate) ... ok
+test_engineering (test_hai.Tests.test_engineering) ... ok
+test_extension (test_hai.Tests.test_extension) ... ok
+test_fail (test_hai.Tests.test_fail) ... ok
+test_gate (test_hai.Tests.test_gate) ... ok
+test_hash (test_hai.Tests.test_hash) ... ok
+test_hook (test_hai.Tests.test_hook) ... ok
+test_hr (test_hai.Tests.test_hr) ... ok
+test_install (test_hai.Tests.test_install) ... ok
+test_memory (test_hai.Tests.test_memory) ... ok
+test_pause (test_hai.Tests.test_pause) ... ok
+test_proposal (test_hai.Tests.test_proposal) ... ok
+test_race (test_hai.Tests.test_race) ... ok
+test_registry (test_hai.Tests.test_registry) ... ok
+test_reject (test_hai.Tests.test_reject) ... ok
+test_reject_plan (test_hai.Tests.test_reject_plan) ... ok
+test_release (test_hai.Tests.test_release) ... ok
+test_replan (test_hai.Tests.test_replan) ... ok
+test_restore_refuse_escape (test_hai.Tests.test_restore_refuse_escape) ... ok
+test_scheduler (test_hai.Tests.test_scheduler) ... ok
+test_separation (test_hai.Tests.test_separation) ... ok
+test_skip (test_hai.Tests.test_skip) ... ok
+test_stop (test_hai.Tests.test_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.137s
+
+OK
+cbfed81451fa237a76a1c79e804746a5e5bb44925e29b173038e8ee0fb04eeaa  HAI_Corporation_V2.0_Documents.zip
+f4f4c61eedfd2b1b4c220733e5046d56a806af9691b262b0dcf67063e7ebf9ac  HAI_Corporation_V2.0_Source.zip
+4d4143cbcd123799b9e3ba57dbc9c0595ac243c092e0b3346bf0e3137f6755bf  HAI_Corporation_V2.0.msi
